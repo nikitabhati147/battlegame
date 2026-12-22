@@ -2,6 +2,8 @@
 
 **A 3D fighting game through the Mahabharata, with an enemy that taught itself to fight, and controls that can be your own body.**
 
+**[Play it in your browser](https://nikitabhati147.github.io/battlegame/)**
+
 Play it with a keyboard, a touchscreen, or by punching and kicking in front of your webcam. Drag to watch the fight from any side.
 
 ## What is in it
