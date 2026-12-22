@@ -1,0 +1,30 @@
+
+
+
+
+body {
+    margin: 0;
+    overflow: hidden; /* Hide scrollbars */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #000; /* Overall black background */
+    font-family: 'Press Start 2P', cursive; /* A common pixel font */
+}
+
+.nameLabel {
+    position: absolute;
+    top: 40px;
+    font-size: 20px;
+    font-weight: bold;
+    color: white;
+}
+
+#player1Label {
+    left: 50px;
+}
+
+#player2Label {
+    right: 50px;
+}

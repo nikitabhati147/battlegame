@@ -42,7 +42,7 @@ submitName.addEventListener("click", () => {
 });
 
 document.getElementById("instructionsBtn").addEventListener("click", () => {
-    alert("Player 1: Use WAD + Space\nPlayer 2: Use Arrow Keys + Enter");
+    alert("Player 1: Use W A D to move, X to attack\nPlayer 2: Use the arrow keys to move, M to attack");
 });
 
 document.getElementById("exitBtn").addEventListener("click", () => {
@@ -90,7 +90,7 @@ const player = new Fighter({
    },
    color:"red",
 
-   imageSrc : './game/assets/characters/spritesheets/Brawler Girl/idle.png',
+   imageSrc : './game/assets/characters/Spritesheets/Brawler Girl/idle.png',
    framesMax : 4,
    scale : 4,
    offset : {
@@ -100,11 +100,11 @@ const player = new Fighter({
 
    sprites : {
     idle: {
-        imageSrc : './game/assets/characters/spritesheets/Brawler Girl/idle.png',
+        imageSrc : './game/assets/characters/Spritesheets/Brawler Girl/idle.png',
         framesMax : 4
     },
     walk:{
-        imageSrc : './game/assets/characters/spritesheets/Brawler Girl/walk.png',
+        imageSrc : './game/assets/characters/Spritesheets/Brawler Girl/walk.png',
         framesMax : 10,
         offset:{x:100,
                 y:80
@@ -113,18 +113,18 @@ const player = new Fighter({
         image:new Image()
     },
     jump :{
-        imageSrc : './game/assets/characters/spritesheets/Brawler Girl/jump.png',
+        imageSrc : './game/assets/characters/Spritesheets/Brawler Girl/jump.png',
         framesMax : 4,
         image:new Image()
     },
     
     punch:{
-        imageSrc : './game/assets/characters/spritesheets/Brawler Girl/dive_kick.png',
+        imageSrc : './game/assets/characters/Spritesheets/Brawler Girl/dive_kick.png',
         framesMax : 5
     }, 
     
     hurt:{
-        imageSrc : './game/assets/characters/spritesheets/Brawler Girl/hurt.png',
+        imageSrc : './game/assets/characters/Spritesheets/Brawler Girl/hurt.png',
         framesMax : 2
     }
  
@@ -147,7 +147,7 @@ const enemy = new Fighter({
     y:0
    },
    color:"green",
-   imageSrc : './game/assets/characters/spritesheets/Enemy Punk/idle.png',
+   imageSrc : './game/assets/characters/Spritesheets/Enemy Punk/idle.png',
    framesMax : 4,
    scale : 4,
    offset : {
@@ -156,22 +156,22 @@ const enemy = new Fighter({
    },
    sprites : {
     idle: {
-        imageSrc : './game/assets/characters/spritesheets/Enemy Punk/idle.png',
+        imageSrc : './game/assets/characters/Spritesheets/Enemy Punk/idle.png',
         framesMax : 4
     },
     walk:{
-        imageSrc : './game/assets/characters/spritesheets/Enemy Punk/walk.png',
+        imageSrc : './game/assets/characters/Spritesheets/Enemy Punk/walk.png',
         framesMax : 4,
         image:new Image()
     },
 
     punch:{
-        imageSrc : './game/assets/characters/spritesheets/Enemy Punk/punch.png',
+        imageSrc : './game/assets/characters/Spritesheets/Enemy Punk/punch.png',
         framesMax : 3.1,
         
     },  
     hurt:{
-        imageSrc : './game/assets/characters/spritesheets/Enemy Punk/hurt.png',
+        imageSrc : './game/assets/characters/Spritesheets/Enemy Punk/hurt.png',
         framesMax : 4
     }
     
