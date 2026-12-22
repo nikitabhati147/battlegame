@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Dharmayudh</title>
+  <meta name="description" content="A 3D fighting game through the Mahabharata, with a self-taught AI enemy and body control through your webcam.">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;600;800&family=Yatra+One&display=swap">
+  <link rel="stylesheet" href="style.css">
+  <script type="importmap">{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.188.0/build/three.module.min.js" } }</script>
+</head>
+<body>
+  <canvas id="stage" aria-label="The fight. Drag to look around."></canvas>
+
+  <canvas id="overlay" aria-hidden="true"></canvas>
+  <div id="mood"></div>
+
+  <div id="hud" hidden>
+    <div class="bars">
+      <div class="side" data-side="0"><div class="who"><b></b><span class="pips"></span></div><div class="health"><i class="lost"></i><i class="left"></i></div><div class="guard"><i></i></div><div class="energy"><i></i></div></div>
+      <div id="timer">60</div>
+      <div class="side right" data-side="1"><div class="who"><b></b><span class="pips"></span></div><div class="health"><i class="lost"></i><i class="left"></i></div><div class="guard"><i></i></div><div class="energy"><i></i></div></div>
+    </div>
+    <div class="combo" data-combo="0"></div>
+    <div class="combo right" data-combo="1"></div>
+    <div id="tools">
+      <button data-tool="view" title="Change view (C)">View</button>
+      <button data-tool="mute" title="Sound (M)">Sound</button>
+      <button data-tool="pause" title="Pause (Esc)">Pause</button>
+    </div>
+    <div id="pad">
+      <div><button data-key="left" aria-label="Left">◀</button><button data-key="right" aria-label="Right">▶</button></div>
+      <div><button data-key="block">Block</button><button data-key="jump">Jump</button><button data-key="punch">Punch</button><button data-key="kick">Kick</button><button data-key="special">Special</button></div>
+    </div>
+  </div>
+
+  <div id="announce" role="status"></div>
+  <div id="body-panel" hidden><canvas width="320" height="240"></canvas><p></p></div>
+  <main id="screen"></main>
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
